@@ -58,19 +58,33 @@ def parse_cards(page: str) -> dict[str, dict]:
         d: dict = {"mediatype": (re.search(r'data-mediatype="(\w+)"', c) or [None, None])[1]}
         m = re.search(r'<img[^>]*poster-card[^>]*src="([^"]+)"', c)
         d["poster"] = m and m.group(1).replace("/w200/", "/w500/")
-        m = re.search(r'class="idscore"[^>]*>\s*([^<]*?)\s*<', c)
+        m = (re.search(r'class="poster-score-overlay"[^>]*>\s*([^<]*?)\s*<', c)
+             or re.search(r'class="idscore"[^>]*>\s*([^<]*?)\s*<', c))
         d["mdb_score"] = m.group(1) if m and m.group(1) not in ("?", "") else None
         m = re.search(r'movie-title" title="([^"]+)"', c)
         d["title"] = m and html.unescape(m.group(1))
         m = re.search(r'collapsible-description"[^>]*>(.*?)</div>', c, re.S)
         d["synopsis"] = _txt(m and m.group(1))
+        d["watch"] = sorted({html.unescape(w) for w in re.findall(r'Watch on ([^"]+?)"', c)}) or None
+        m = re.search(r'class="card-age-value">\s*([^<]+?)\s*<', c)
+        d["age"] = m and m.group(1)
         ratings = {}
+        # Layout since Nov 2026: <a class="card-rating" href=URL><img alt=SOURCE>
+        #   <span class="card-rating-score">7.7</span>...<span class="card-rating-votes">8.9K</span></a>
+        for g in re.finditer(
+            r'<a class="card-rating"\s+href="([^"]+)".*?alt="([^"]+)".*?'
+            r'card-rating-score">\s*([^<]*?)\s*<.*?card-rating-votes">\s*([^<]*?)\s*<', c, re.S):
+            if "card-rating--rank-only" in g.group(0)[:60]:
+                continue
+            ratings[g.group(2).strip()] = {
+                "url": html.unescape(g.group(1)), "rating": g.group(3) or None, "votes": g.group(4) or None}
+        # Older layout (before Nov 2026)
         for g in re.finditer(
             r'<a\s+href="([^"]+)"[^>]*>([^<]+)</a></div>'
             r'(?:<div class="three wide column idtext">\s*([^<]*?)\s*</div>)?'
             r'(?:<div class="one wide column idsmall">/?([^<]*?)/?</div>)?', c):
-            ratings[g.group(2).strip()] = {
-                "url": g.group(1), "rating": g.group(3) or None, "votes": g.group(4) or None}
+            ratings.setdefault(g.group(2).strip(), {
+                "url": g.group(1), "rating": g.group(3) or None, "votes": g.group(4) or None})
         d["ratings"] = ratings
         imdb = re.search(r"tt\d+", ratings.get("IMDb", {}).get("url", ""))
         if imdb:
@@ -104,11 +118,13 @@ def fetch_cards(list_url: str, wanted: set[str]) -> dict[str, dict]:
 # ---------------------------------------------------------------- feed
 
 def fmt_votes(v: str | None) -> str:
+    if not v:
+        return ""
     try:
         n = int(v.replace(",", ""))
-    except (AttributeError, ValueError):
-        return ""
-    return f" ({n/1000:.1f}k votes)" if n >= 1000 else f" ({n} votes)"
+    except ValueError:
+        return f" ({v} votes)"  # already abbreviated, e.g. "8.9K"
+    return f" ({n/1000:.1f}K votes)" if n >= 1000 else f" ({n} votes)"
 
 
 def item_xml(k: str, it: dict, m: dict, pub: str, list_url: str) -> str:
@@ -133,6 +149,10 @@ def item_xml(k: str, it: dict, m: dict, pub: str, list_url: str) -> str:
             others.append(f"{label} {r}{'%' if src == 'Tomatoes' else ''}")
     if others:
         facts.append("<b>Other:</b> " + escape(" · ".join(others)))
+    if m.get("watch"):
+        facts.append("<b>Where to watch:</b> " + escape(", ".join(m["watch"])))
+    if m.get("age"):
+        facts.append(f"<b>Age:</b> {escape(m['age'])}")
 
     body = ""
     if m.get("poster"):
@@ -198,6 +218,7 @@ def build(name: str, list_url: str) -> None:
         print(f"  scrape failed: {e}", file=sys.stderr)
         cards = {}
     meta.update(cards)
+    scrape_broken = bool(by_key) and not cards
 
     ordered = sorted(by_key, key=lambda k: datetime.strptime(state[k], DATE_FMT), reverse=True)[:MAX_ITEMS]
     entries = [item_xml(k, by_key[k], meta.get(k, {}), state[k], list_url) for k in ordered]
@@ -223,6 +244,9 @@ def build(name: str, list_url: str) -> None:
         print(f"  wrote {len(entries)} items")
     else:
         print("  feed unchanged")
+    if scrape_broken:
+        # Fail the run (GitHub emails the repo owner) so a layout change gets noticed.
+        raise RuntimeError("scraped 0 cards from the list page; MDBList layout may have changed")
 
 
 def main() -> int:
