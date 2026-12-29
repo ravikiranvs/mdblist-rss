@@ -114,7 +114,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt10794054",
     "rating": "6.7",
-    "votes": "13.3K"
+    "votes": "13.4K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/the-weight-2026",
@@ -124,7 +124,7 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1433583",
     "rating": "70",
-    "votes": "177"
+    "votes": "179"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/the-weight-2026/",
@@ -167,7 +167,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt11995650",
     "rating": "8.1",
-    "votes": "35.5K"
+    "votes": "36.7K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/i-play-rocky-2026",
@@ -177,7 +177,7 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1286656",
     "rating": "81",
-    "votes": "334"
+    "votes": "357"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/i-play-rocky/",
@@ -220,7 +220,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt13609648",
     "rating": "7.1",
-    "votes": "16.8K"
+    "votes": "16.9K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/sense-and-sensibility-2026",
@@ -230,7 +230,7 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1503762",
     "rating": "71",
-    "votes": "236"
+    "votes": "240"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/sense-and-sensibility-2026/",
@@ -283,12 +283,12 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1294189",
     "rating": "65",
-    "votes": "354"
+    "votes": "356"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/the-mongoose-2026/",
     "rating": "2.2",
-    "votes": "9.6K"
+    "votes": "9.9K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/the_mongoose",
@@ -379,7 +379,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt13884466",
     "rating": "3.6",
-    "votes": "781"
+    "votes": "783"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/model-citizen-2026",
@@ -412,7 +412,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt14129116",
     "rating": "6.2",
-    "votes": "4.5K"
+    "votes": "4.6K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/a-talent-for-murder-2026",
@@ -465,7 +465,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt14371256",
     "rating": "6.2",
-    "votes": "7K"
+    "votes": "7.1K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/klara-and-the-sun-2026",
@@ -474,8 +474,8 @@
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/858035",
-    "rating": "63",
-    "votes": "135"
+    "rating": "64",
+    "votes": "138"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/klara-and-the-sun/",
@@ -556,7 +556,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt14413964",
     "rating": "6.7",
-    "votes": "9.3K"
+    "votes": "9.4K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/steps-2026",
@@ -598,7 +598,7 @@
  "tt14538056": {
   "mediatype": "movie",
   "poster": "https://image.tmdb.org/t/p/w500/56zHwAljfyon2gQk2q1Ha3p8LsT.jpg",
-  "mdb_score": "4.8",
+  "mdb_score": "4.9",
   "title": "The Night Driver (2026)",
   "synopsis": "Hurdis Matheson, a traveling pharmaceutical salesman, is desperate to return home to his wife Cheryl and family after surviving a run-in with a psychotic killer, only to be stalked relentlessly by him across the country.",
   "watch": [
@@ -609,12 +609,12 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt14538056",
     "rating": "4.8",
-    "votes": "782"
+    "votes": "795"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/the-night-driver-2026",
     "rating": "66",
-    "votes": "238"
+    "votes": "247"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1547905",
@@ -624,7 +624,7 @@
    "Letterboxd": {
     "url": "https://letterboxd.com/film/the-night-driver/",
     "rating": "3.0",
-    "votes": "471"
+    "votes": "531"
    }
   }
  },
@@ -641,7 +641,7 @@
   "ratings": {
    "IMDb": {
     "url": "https://www.imdb.com/title/tt15095848",
-    "rating": "6.9",
+    "rating": "6.8",
     "votes": "3.1K"
    },
    "Trakt": {
@@ -695,7 +695,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt16995302",
     "rating": "5.6",
-    "votes": "32.7K"
+    "votes": "33.9K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/the-man-with-the-bag-2026",
@@ -705,7 +705,7 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1137888",
     "rating": "64",
-    "votes": "577"
+    "votes": "588"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/the-man-with-the-bag/",
@@ -748,7 +748,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt17055444",
     "rating": "6.6",
-    "votes": "2.5K"
+    "votes": "2.6K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/hershey-2026",
@@ -820,6 +820,59 @@
    }
   }
  },
+ "tt1756855": {
+  "mediatype": "movie",
+  "poster": "https://image.tmdb.org/t/p/w500/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
+  "mdb_score": "8.0",
+  "title": "Coyote vs. Acme (2026)",
+  "synopsis": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
+  "watch": [
+   "Apple TV Store"
+  ],
+  "age": "7+",
+  "ratings": {
+   "IMDb": {
+    "url": "https://www.imdb.com/title/tt1756855",
+    "rating": "7.2",
+    "votes": "61.5K"
+   },
+   "Trakt": {
+    "url": "https://trakt.tv/movies/coyote-vs-acme-2026",
+    "rating": "77",
+    "votes": "9.6K"
+   },
+   "TMDb": {
+    "url": "https://www.themoviedb.org/movie/1204680",
+    "rating": "80",
+    "votes": "1.8K"
+   },
+   "Letterboxd": {
+    "url": "https://letterboxd.com/film/coyote-vs-acme/",
+    "rating": "3.8",
+    "votes": "759.2K"
+   },
+   "Tomatoes": {
+    "url": "https://www.rottentomatoes.com/m/coyote_vs_acme",
+    "rating": "96",
+    "votes": "308"
+   },
+   "Popcorn": {
+    "url": "https://www.rottentomatoes.com/m/coyote_vs_acme",
+    "rating": "94",
+    "votes": "2.5K"
+   },
+   "Metacritic": {
+    "url": "https://www.metacritic.com/movie/coyote-vs-acme",
+    "rating": "77",
+    "votes": "46"
+   },
+   "RogerEbert": {
+    "url": "https://www.rogerebert.com/reviews/coyote-vs-acme-looney-tunes-will-forte-john-cena-film-review-2026",
+    "rating": "3.0",
+    "votes": null
+   }
+  }
+ },
  "tt18270542": {
   "mediatype": "movie",
   "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
@@ -834,27 +887,27 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt18270542",
     "rating": "7.4",
-    "votes": "26.2K"
+    "votes": "29.5K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/ray-gunn-2026",
-    "rating": "79",
-    "votes": "2.8K"
+    "rating": "80",
+    "votes": "3.4K"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/940009",
     "rating": "78",
-    "votes": "465"
+    "votes": "507"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/ray-gunn/",
     "rating": "3.8",
-    "votes": "323.1K"
+    "votes": "408K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/ray_gunn",
     "rating": "90",
-    "votes": "175"
+    "votes": "177"
    },
    "Popcorn": {
     "url": "https://www.rottentomatoes.com/m/ray_gunn",
@@ -896,8 +949,8 @@
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1568060",
-    "rating": "69",
-    "votes": "85"
+    "rating": "68",
+    "votes": "87"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/perfect-liars/",
@@ -925,11 +978,11 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt18468926",
     "rating": "4.9",
-    "votes": "260"
+    "votes": "261"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/concessions-2026",
-    "rating": "52",
+    "rating": "51",
     "votes": "9"
    },
    "TMDb": {
@@ -940,7 +993,7 @@
    "Letterboxd": {
     "url": "https://letterboxd.com/film/concessions-2025/",
     "rating": "3.3",
-    "votes": "502"
+    "votes": "509"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/concessions",
@@ -962,23 +1015,23 @@
   "ratings": {
    "IMDb": {
     "url": "https://www.imdb.com/title/tt2056785",
-    "rating": "8.4",
-    "votes": "50.9K"
+    "rating": "8.3",
+    "votes": "51.7K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/wildwood-2026",
     "rating": "86",
-    "votes": "3.7K"
+    "votes": "3.9K"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/791523",
     "rating": "82",
-    "votes": "608"
+    "votes": "621"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/wildwood-2026/",
     "rating": "4.3",
-    "votes": "821.6K"
+    "votes": "838.5K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/wildwood",
@@ -1016,7 +1069,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt21285562",
     "rating": "6.2",
-    "votes": "52.4K"
+    "votes": "52.9K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/the-dog-stars-2026",
@@ -1069,7 +1122,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt22084616",
     "rating": "7.8",
-    "votes": "442.6K"
+    "votes": "444.7K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/spider-man-brand-new-day-2026",
@@ -1078,8 +1131,8 @@
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/969681",
-    "rating": "83",
-    "votes": "7.9K"
+    "rating": "84",
+    "votes": "8K"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/spider-man-brand-new-day/",
@@ -1122,7 +1175,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt23130254",
     "rating": "5.9",
-    "votes": "388"
+    "votes": "391"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/long-day-s-journey-into-night-2026",
@@ -1165,22 +1218,22 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt2321555",
     "rating": "6.3",
-    "votes": "4.1K"
+    "votes": "4.2K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/the-cat-in-the-hat-2026",
-    "rating": "72",
-    "votes": "358"
+    "rating": "73",
+    "votes": "531"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1117898",
     "rating": "70",
-    "votes": "89"
+    "votes": "92"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/the-cat-in-the-hat-2026/",
     "rating": "3.0",
-    "votes": "31.4K"
+    "votes": "34.1K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/the_cat_in_the_hat",
@@ -1223,22 +1276,22 @@
    "Trakt": {
     "url": "https://trakt.tv/movies/madden-2026",
     "rating": "64",
-    "votes": "896"
+    "votes": "912"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1131943",
-    "rating": "63",
+    "rating": "64",
     "votes": "126"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/madden-2026/",
     "rating": "2.3",
-    "votes": "39.7K"
+    "votes": "40.2K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/madden",
     "rating": "18",
-    "votes": "72"
+    "votes": "73"
    },
    "Popcorn": {
     "url": "https://www.rottentomatoes.com/m/madden",
@@ -1324,7 +1377,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt27369017",
     "rating": "6.5",
-    "votes": "44.4K"
+    "votes": "44.8K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/hope-2026",
@@ -1377,7 +1430,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt27419420",
     "rating": "5.8",
-    "votes": "40.4K"
+    "votes": "40.7K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/street-fighter-2026",
@@ -1387,7 +1440,7 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1153576",
     "rating": "65",
-    "votes": "769"
+    "votes": "775"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/street-fighter-2026/",
@@ -1429,8 +1482,8 @@
   "ratings": {
    "IMDb": {
     "url": "https://www.imdb.com/title/tt27725750",
-    "rating": "6.0",
-    "votes": "181"
+    "rating": "5.9",
+    "votes": "201"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/eternal-return-2026",
@@ -1439,8 +1492,8 @@
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1125822",
-    "rating": "88",
-    "votes": "4"
+    "rating": "79",
+    "votes": "5"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/eternal-return-2025/",
@@ -1478,7 +1531,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt27733119",
     "rating": "5.0",
-    "votes": "875"
+    "votes": "919"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/dreamquil-2026",
@@ -1521,7 +1574,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt27739255",
     "rating": "6.2",
-    "votes": "844"
+    "votes": "847"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/charlie-harper-2026",
@@ -1574,7 +1627,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt28498219",
     "rating": "5.6",
-    "votes": "17K"
+    "votes": "17.1K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/matchbox-the-movie-2026",
@@ -1584,7 +1637,7 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1148365",
     "rating": "73",
-    "votes": "740"
+    "votes": "747"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/matchbox-the-movie/",
@@ -1627,7 +1680,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt28535715",
     "rating": "6.3",
-    "votes": "23.7K"
+    "votes": "23.9K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/whalefall-2026",
@@ -1636,8 +1689,8 @@
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1255833",
-    "rating": "71",
-    "votes": "574"
+    "rating": "72",
+    "votes": "578"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/whalefall/",
@@ -1680,7 +1733,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt28553375",
     "rating": "7.5",
-    "votes": "6.4K"
+    "votes": "6.5K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/de-gaulle-resistance-2026",
@@ -1689,7 +1742,7 @@
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1165366",
-    "rating": "77",
+    "rating": "78",
     "votes": "332"
    },
    "Letterboxd": {
@@ -1728,7 +1781,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt28772290",
     "rating": "4.2",
-    "votes": "609"
+    "votes": "610"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/ever-after-2026",
@@ -1771,7 +1824,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt28784376",
     "rating": "5.9",
-    "votes": "657"
+    "votes": "659"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/mum-i-m-alien-pregnant-2026",
@@ -1818,8 +1871,8 @@
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1185344",
-    "rating": "50",
-    "votes": "106"
+    "rating": "49",
+    "votes": "108"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/the-beast-2026/",
@@ -1862,7 +1915,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt29611136",
     "rating": "7.2",
-    "votes": "21.5K"
+    "votes": "21.8K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/wicker-2026",
@@ -1871,8 +1924,8 @@
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1195803",
-    "rating": "74",
-    "votes": "198"
+    "rating": "73",
+    "votes": "204"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/wicker/",
@@ -1915,7 +1968,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt29630464",
     "rating": "4.4",
-    "votes": "1.9K"
+    "votes": "2K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/don-t-move-2026",
@@ -1958,7 +2011,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt29714073",
     "rating": "6.7",
-    "votes": "11.6K"
+    "votes": "11.7K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/bad-apples-2026",
@@ -2033,7 +2086,7 @@
  "tt30505578": {
   "mediatype": "movie",
   "poster": "https://image.tmdb.org/t/p/w500/ma12gevcUAufhvjCyrsLVDvgFmg.jpg",
-  "mdb_score": "4.3",
+  "mdb_score": "4.2",
   "title": "Feed (2026)",
   "synopsis": "Five social media influencers spend a weekend at a forest retreat but inadvertently awaken and confront the world's first vampire.",
   "watch": [
@@ -2044,22 +2097,22 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt30505578",
     "rating": "3.7",
-    "votes": "830"
+    "votes": "836"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/feed-2026",
     "rating": "54",
-    "votes": "323"
+    "votes": "326"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1128204",
-    "rating": "62",
-    "votes": "62"
+    "rating": "61",
+    "votes": "64"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/feed-2026/",
     "rating": "1.9",
-    "votes": "4.1K"
+    "votes": "4.2K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/feed_2026",
@@ -2081,23 +2134,23 @@
   "ratings": {
    "IMDb": {
     "url": "https://www.imdb.com/title/tt30850718",
-    "rating": "4.6",
+    "rating": "4.5",
     "votes": "1.5K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/april-x-2026",
     "rating": "58",
-    "votes": "91"
+    "votes": "97"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1403676",
-    "rating": "50",
-    "votes": "11"
+    "rating": "47",
+    "votes": "13"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/april-x/",
-    "rating": "2.3",
-    "votes": "4.2K"
+    "rating": "2.2",
+    "votes": "4.7K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/april_x",
@@ -2106,7 +2159,7 @@
    },
    "Popcorn": {
     "url": "https://www.rottentomatoes.com/m/april_x",
-    "rating": "52",
+    "rating": "53",
     "votes": "100"
    }
   }
@@ -2125,7 +2178,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt31049299",
     "rating": "5.7",
-    "votes": "40.8K"
+    "votes": "40.9K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/animals-2026",
@@ -2135,7 +2188,7 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1236045",
     "rating": "67",
-    "votes": "870"
+    "votes": "873"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/animals-2026/",
@@ -2211,7 +2264,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt31179962",
     "rating": "7.2",
-    "votes": "1.7K"
+    "votes": "1.8K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/jimmy-2026",
@@ -2220,8 +2273,8 @@
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1241478",
-    "rating": "85",
-    "votes": "12"
+    "rating": "84",
+    "votes": "16"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/jimmy-2026/",
@@ -2264,7 +2317,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt31183803",
     "rating": "5.6",
-    "votes": "401"
+    "votes": "404"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/a-prayer-for-the-dying-2026",
@@ -2293,6 +2346,59 @@
    }
   }
  },
+ "tt31192372": {
+  "mediatype": "movie",
+  "poster": "https://image.tmdb.org/t/p/w500/fgSm5ylwiXbIHn8UbUXDjk9RRu4.jpg",
+  "mdb_score": "5.4",
+  "title": "Fall 2: Deadpoint (2026)",
+  "synopsis": "On a perilous climb across Thailand's Mount Kwan, two climbers become trapped thousands of feet above the ground, where vertigo-inducing heights, sheer exposure, and impossible odds turn every moment into a fight for survival.",
+  "watch": [
+   "Apple TV Store"
+  ],
+  "age": "14+",
+  "ratings": {
+   "IMDb": {
+    "url": "https://www.imdb.com/title/tt31192372",
+    "rating": "5.2",
+    "votes": "19.7K"
+   },
+   "Trakt": {
+    "url": "https://trakt.tv/movies/fall-2-deadpoint-2026",
+    "rating": "62",
+    "votes": "3.4K"
+   },
+   "TMDb": {
+    "url": "https://www.themoviedb.org/movie/1101412",
+    "rating": "71",
+    "votes": "1K"
+   },
+   "Letterboxd": {
+    "url": "https://letterboxd.com/film/fall-2-deadpoint/",
+    "rating": "2.1",
+    "votes": "95.5K"
+   },
+   "Tomatoes": {
+    "url": "https://www.rottentomatoes.com/m/fall_2_deadpoint",
+    "rating": "52",
+    "votes": "64"
+   },
+   "Popcorn": {
+    "url": "https://www.rottentomatoes.com/m/fall_2_deadpoint",
+    "rating": "63",
+    "votes": "250"
+   },
+   "Metacritic": {
+    "url": "https://www.metacritic.com/movie/fall-2-deadpoint",
+    "rating": "54",
+    "votes": "12"
+   },
+   "RogerEbert": {
+    "url": "https://www.rogerebert.com/reviews/fall-2-deadpoint-movie-review-2026",
+    "rating": "1.5",
+    "votes": null
+   }
+  }
+ },
  "tt31450459": {
   "mediatype": "movie",
   "poster": "https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
@@ -2305,22 +2411,22 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt31450459",
     "rating": "7.5",
-    "votes": "54.1K"
+    "votes": "54.4K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/digger-2026",
-    "rating": "74",
-    "votes": "2.4K"
+    "rating": "73",
+    "votes": "2.5K"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1248832",
-    "rating": "74",
-    "votes": "607"
+    "rating": "75",
+    "votes": "626"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/digger-2026/",
     "rating": "3.9",
-    "votes": "689.1K"
+    "votes": "696.4K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/digger_2026",
@@ -2347,7 +2453,7 @@
  "tt31456607": {
   "mediatype": "movie",
   "poster": "https://image.tmdb.org/t/p/w500/gUJezWJqMeeTH6rH91j9lzUfwPH.jpg",
-  "mdb_score": "5.4",
+  "mdb_score": "5.5",
   "title": "Trust Me, I'm a Doctor (2026)",
   "synopsis": "The life of Dr. Sandeep Kapoor was turned upside down when he's implicated in the wrongful death trial of one-time Playboy centerfold Anna Nicole Smith.",
   "watch": [
@@ -2358,12 +2464,12 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt31456607",
     "rating": "5.7",
-    "votes": "425"
+    "votes": "429"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/trust-me-i-m-a-doctor-2026",
-    "rating": "65",
-    "votes": "51"
+    "rating": "67",
+    "votes": "57"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1249202",
@@ -2373,7 +2479,7 @@
    "Letterboxd": {
     "url": "https://letterboxd.com/film/trust-me-im-a-doctor/",
     "rating": "3.1",
-    "votes": "639"
+    "votes": "650"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/trust_me_im_a_doctor",
@@ -2401,7 +2507,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt32213169",
     "rating": "6.4",
-    "votes": "8.5K"
+    "votes": "8.6K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/way-of-the-warrior-kid-2026",
@@ -2411,12 +2517,12 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1280115",
     "rating": "77",
-    "votes": "220"
+    "votes": "222"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/way-of-the-warrior-kid/",
     "rating": "2.7",
-    "votes": "14.6K"
+    "votes": "15.2K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/way_of_the_warrior_kid",
@@ -2454,7 +2560,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt32261958",
     "rating": "6.0",
-    "votes": "50.5K"
+    "votes": "51.8K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/verity-2026",
@@ -2507,7 +2613,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt32268691",
     "rating": "5.4",
-    "votes": "11.3K"
+    "votes": "11.4K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/onslaught-2026",
@@ -2516,8 +2622,8 @@
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1284046",
-    "rating": "57",
-    "votes": "228"
+    "rating": "58",
+    "votes": "234"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/onslaught-2026/",
@@ -2559,23 +2665,23 @@
   "ratings": {
    "IMDb": {
     "url": "https://www.imdb.com/title/tt32268992",
-    "rating": "5.0",
-    "votes": "9.3K"
+    "rating": "5.1",
+    "votes": "9.4K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/sacrifice-2026",
     "rating": "53",
-    "votes": "1K"
+    "votes": "1.1K"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1284186",
     "rating": "54",
-    "votes": "202"
+    "votes": "206"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/sacrifice-2025/",
     "rating": "2.6",
-    "votes": "45.5K"
+    "votes": "49.5K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/sacrifice_2025",
@@ -2584,7 +2690,7 @@
    },
    "Popcorn": {
     "url": "https://www.rottentomatoes.com/m/sacrifice_2025",
-    "rating": "34",
+    "rating": "33",
     "votes": "250"
    },
    "Metacritic": {
@@ -2676,7 +2782,7 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1376400",
     "rating": "59",
-    "votes": "87"
+    "votes": "88"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/crawlers-2026/",
@@ -2708,7 +2814,7 @@
  "tt32358390": {
   "mediatype": "movie",
   "poster": "https://image.tmdb.org/t/p/w500/n5gSNf55KWfDc9hqP4H1KCCSutE.jpg",
-  "mdb_score": "7.0",
+  "mdb_score": "6.9",
   "title": "The Cycle (2026)",
   "synopsis": "When police discover a corpse beside a crime scene, their only lead is the man's estranged daughter, who must unravel the secret her father thought he took to the grave.",
   "watch": [
@@ -2719,22 +2825,22 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt32358390",
     "rating": "6.3",
-    "votes": "13.2K"
+    "votes": "13.3K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/the-cycle-2026",
-    "rating": "67",
-    "votes": "1.6K"
+    "rating": "66",
+    "votes": "1.7K"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1290418",
-    "rating": "68",
-    "votes": "228"
+    "rating": "67",
+    "votes": "234"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/the-cycle-2026-2/",
     "rating": "3.2",
-    "votes": "52.2K"
+    "votes": "54.2K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/the_cycle_2026",
@@ -2772,7 +2878,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt32393988",
     "rating": "6.0",
-    "votes": "38.7K"
+    "votes": "39K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/insidious-out-of-the-further-2026",
@@ -2816,24 +2922,26 @@
   "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
   "mdb_score": "7.6",
   "title": "The Hunger Games: Sunrise on the Reaping (2026)",
-  "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-  "watch": null,
+  "synopsis": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.",
+  "watch": [
+   "Apple TV Store"
+  ],
   "age": "14+",
   "ratings": {
    "IMDb": {
     "url": "https://www.imdb.com/title/tt32558705",
     "rating": "7.4",
-    "votes": "76.3K"
+    "votes": "76.9K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/the-hunger-games-sunrise-on-the-reaping-2026",
     "rating": "82",
-    "votes": "7.7K"
+    "votes": "8.1K"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1300968",
     "rating": "76",
-    "votes": "834"
+    "votes": "874"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/the-hunger-games-sunrise-on-the-reaping/",
@@ -2876,7 +2984,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt32588798",
     "rating": "5.9",
-    "votes": "25.9K"
+    "votes": "26.2K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/practical-magic-2-2026",
@@ -2928,8 +3036,8 @@
   "ratings": {
    "IMDb": {
     "url": "https://www.imdb.com/title/tt32637236",
-    "rating": "4.7",
-    "votes": "190"
+    "rating": "4.6",
+    "votes": "201"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/after-the-silence-2026",
@@ -2938,8 +3046,8 @@
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1393964",
-    "rating": "68",
-    "votes": "9"
+    "rating": "71",
+    "votes": "10"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/after-the-silence-2026-1/",
@@ -2967,7 +3075,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt32752251",
     "rating": "5.6",
-    "votes": "384"
+    "votes": "388"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/falling-2026",
@@ -3010,7 +3118,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt32827454",
     "rating": "5.2",
-    "votes": "772"
+    "votes": "774"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/tiny-fugitives-2026",
@@ -3097,6 +3205,44 @@
    }
   }
  },
+ "tt33038782": {
+  "mediatype": "movie",
+  "poster": "https://image.tmdb.org/t/p/w500/eTWcOmwSqC8Xr5o5VKFj7BFHKSI.jpg",
+  "mdb_score": "4.8",
+  "title": "Stranglehold (2026)",
+  "synopsis": "Fed up with their lives, barely eking by in small-town Arkansas, a stripper with dreams and her Army vet husband decide to rob the strip club that employs her.",
+  "watch": [
+   "Apple TV Store"
+  ],
+  "age": "16+",
+  "ratings": {
+   "IMDb": {
+    "url": "https://www.imdb.com/title/tt33038782",
+    "rating": "4.8",
+    "votes": "693"
+   },
+   "Trakt": {
+    "url": "https://trakt.tv/movies/stranglehold-2026",
+    "rating": "62",
+    "votes": "219"
+   },
+   "TMDb": {
+    "url": "https://www.themoviedb.org/movie/1320039",
+    "rating": "61",
+    "votes": "16"
+   },
+   "Letterboxd": {
+    "url": "https://letterboxd.com/film/stranglehold-2026/",
+    "rating": "2.5",
+    "votes": "1.1K"
+   },
+   "Tomatoes": {
+    "url": "https://www.rottentomatoes.com/m/stranglehold_2026",
+    "rating": "60",
+    "votes": "10"
+   }
+  }
+ },
  "tt33095251": {
   "mediatype": "movie",
   "poster": "https://image.tmdb.org/t/p/w500/6k9I5gJioRFXLTs3KEDGOmyLM89.jpg",
@@ -3111,27 +3257,27 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt33095251",
     "rating": "7.2",
-    "votes": "34.2K"
+    "votes": "34.5K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/tony-2026",
     "rating": "74",
-    "votes": "2.2K"
+    "votes": "2.3K"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1329016",
     "rating": "71",
-    "votes": "326"
+    "votes": "337"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/tony-2026/",
     "rating": "3.8",
-    "votes": "561.5K"
+    "votes": "579.6K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/tony_2026",
     "rating": "92",
-    "votes": "243"
+    "votes": "245"
    },
    "Popcorn": {
     "url": "https://www.rottentomatoes.com/m/tony_2026",
@@ -3164,12 +3310,12 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt33184695",
     "rating": "5.4",
-    "votes": "889"
+    "votes": "895"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/rolling-loud-the-movie-2026",
     "rating": "72",
-    "votes": "176"
+    "votes": "177"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1336166",
@@ -3179,7 +3325,7 @@
    "Letterboxd": {
     "url": "https://letterboxd.com/film/rolling-loud-the-movie/",
     "rating": "2.7",
-    "votes": "5.7K"
+    "votes": "5.8K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/rolling_loud_the_movie",
@@ -3228,7 +3374,7 @@
  },
  "tt33297308": {
   "mediatype": "movie",
-  "poster": "https://image.tmdb.org/t/p/w500/o7MYJveV146pg2HQbQuv2LFK09y.jpg",
+  "poster": "https://image.tmdb.org/t/p/w500/w3i2pr0cAx1Cqef6II84W8jmpfZ.jpg",
   "mdb_score": "3.2",
   "title": "Dead Eyes (2026)",
   "synopsis": "After the death of his sister, Sean and his friends venture into a remote forest to search for his missing father, only to uncover his dark secrets, where grief has become a bridge between the living and the dead.",
@@ -3240,12 +3386,12 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt33297308",
     "rating": "3.7",
-    "votes": "455"
+    "votes": "457"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/dead-eyes-2026",
-    "rating": "52",
-    "votes": "48"
+    "rating": "51",
+    "votes": "50"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1571900",
@@ -3254,8 +3400,8 @@
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/dead-eyes-2026/",
-    "rating": "2.8",
-    "votes": "652"
+    "rating": "2.7",
+    "votes": "685"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/dead_eyes",
@@ -3326,7 +3472,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt33402927",
     "rating": "6.5",
-    "votes": "469"
+    "votes": "472"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/on-behalf-of-my-son-2026",
@@ -3359,7 +3505,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt33764258",
     "rating": "8.3",
-    "votes": "645.2K"
+    "votes": "647.7K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/the-odyssey-2026",
@@ -3412,12 +3558,12 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt33998222",
     "rating": "5.0",
-    "votes": "817"
+    "votes": "828"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/love-language-2026",
-    "rating": "62",
-    "votes": "119"
+    "rating": "61",
+    "votes": "126"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1371730",
@@ -3427,7 +3573,7 @@
    "Letterboxd": {
     "url": "https://letterboxd.com/film/love-language/",
     "rating": "2.6",
-    "votes": "3.4K"
+    "votes": "3.6K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/love_language",
@@ -3455,7 +3601,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt34206385",
     "rating": "6.8",
-    "votes": "62.9K"
+    "votes": "63.4K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/primetime-2026",
@@ -3465,7 +3611,7 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1375441",
     "rating": "66",
-    "votes": "636"
+    "votes": "640"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/primetime-2026/",
@@ -3546,7 +3692,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt34374553",
     "rating": "6.0",
-    "votes": "5K"
+    "votes": "5.2K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/victorian-psycho-2026",
@@ -3556,7 +3702,7 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1379486",
     "rating": "61",
-    "votes": "60"
+    "votes": "63"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/victorian-psycho/",
@@ -3599,7 +3745,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt34379051",
     "rating": "6.5",
-    "votes": "13.6K"
+    "votes": "13.7K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/by-any-means-2026",
@@ -3609,7 +3755,7 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1380417",
     "rating": "68",
-    "votes": "162"
+    "votes": "166"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/by-any-means-2026/",
@@ -3650,7 +3796,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt34382912",
     "rating": "5.5",
-    "votes": "7.5K"
+    "votes": "7.7K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/the-gallerist-2026",
@@ -3713,12 +3859,12 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1381078",
     "rating": "67",
-    "votes": "295"
+    "votes": "299"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/love-of-your-life/",
     "rating": "3.4",
-    "votes": "156.1K"
+    "votes": "159.6K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/love_of_your_life",
@@ -3727,7 +3873,7 @@
    },
    "Popcorn": {
     "url": "https://www.rottentomatoes.com/m/love_of_your_life",
-    "rating": "66",
+    "rating": "65",
     "votes": "250"
    },
    "Metacritic": {
@@ -3809,7 +3955,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt34385689",
     "rating": "6.7",
-    "votes": "12.2K"
+    "votes": "12.7K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/paper-tiger-2026",
@@ -3818,8 +3964,8 @@
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1381273",
-    "rating": "71",
-    "votes": "214"
+    "rating": "70",
+    "votes": "221"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/paper-tiger-2026/",
@@ -3851,7 +3997,7 @@
  "tt34470118": {
   "mediatype": "movie",
   "poster": "https://image.tmdb.org/t/p/w500/5Czi3k9zc8BhJFaz6XNDKC4AUtm.jpg",
-  "mdb_score": "3.8",
+  "mdb_score": "3.9",
   "title": "Rise of the Footsoldier: Retribution (2026)",
   "synopsis": "Tate battles ruthless mercenaries throughout Ibiza as he avenges his friend's death.  Get ready for the biggest and most action packed film in the successful independent crime saga.",
   "watch": [
@@ -3871,13 +4017,13 @@
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1383750",
-    "rating": "64",
+    "rating": "60",
     "votes": "9"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/rise-of-the-footsoldier-retribution/",
     "rating": "2.8",
-    "votes": "682"
+    "votes": "693"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/rise_of_the_footsoldier_retribution",
@@ -3900,7 +4046,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt34611096",
     "rating": "5.9",
-    "votes": "800"
+    "votes": "803"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/the-stunt-driver-2026",
@@ -3937,7 +4083,7 @@
  "tt34691287": {
   "mediatype": "movie",
   "poster": "https://image.tmdb.org/t/p/w500/txWXkDytyuwrfdqtODuTqziTOrC.jpg",
-  "mdb_score": "5.1",
+  "mdb_score": "5.0",
   "title": "In a Holidaze (2026)",
   "synopsis": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
   "watch": [
@@ -3948,22 +4094,22 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt34691287",
     "rating": "5.6",
-    "votes": "12.2K"
+    "votes": "12.4K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/in-a-holidaze-2026",
-    "rating": "67",
-    "votes": "1.8K"
+    "rating": "66",
+    "votes": "1.9K"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1588626",
-    "rating": "60",
-    "votes": "191"
+    "rating": "61",
+    "votes": "193"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/in-a-holidaze/",
     "rating": "2.2",
-    "votes": "119.6K"
+    "votes": "123.7K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/in_a_holidaze",
@@ -3972,7 +4118,7 @@
    },
    "Popcorn": {
     "url": "https://www.rottentomatoes.com/m/in_a_holidaze",
-    "rating": "37",
+    "rating": "36",
     "votes": "100"
    }
   }
@@ -3989,7 +4135,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt34798706",
     "rating": "6.3",
-    "votes": "625"
+    "votes": "632"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/extra-geography-2026",
@@ -4032,7 +4178,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt34890576",
     "rating": "7.3",
-    "votes": "92.6K"
+    "votes": "93.8K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/clayface-2026",
@@ -4042,7 +4188,7 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1400940",
     "rating": "77",
-    "votes": "1.3K"
+    "votes": "1.4K"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/clayface/",
@@ -4121,7 +4267,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt34966140",
     "rating": "6.3",
-    "votes": "12.2K"
+    "votes": "12.5K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/focker-in-law-2026",
@@ -4198,7 +4344,7 @@
   "poster": "https://image.tmdb.org/t/p/w500/3PPPIeSdeivjUn3O9RahGiaJ9b8.jpg",
   "mdb_score": "7.9",
   "title": "Fjord (2026)",
-  "synopsis": "Following the deaths of Mihai's parents, Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
+  "synopsis": "Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
   "watch": [
    "Apple TV Store"
   ],
@@ -4207,7 +4353,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt35410859",
     "rating": "7.4",
-    "votes": "17K"
+    "votes": "17.3K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/fjord-2026",
@@ -4217,7 +4363,7 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1401459",
     "rating": "72",
-    "votes": "278"
+    "votes": "280"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/fjord-2026/",
@@ -4260,7 +4406,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt35511966",
     "rating": "8.0",
-    "votes": "26.4K"
+    "votes": "26.8K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/la-bola-negra-2026",
@@ -4270,7 +4416,7 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1422041",
     "rating": "78",
-    "votes": "445"
+    "votes": "449"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/la-bola-negra/",
@@ -4313,7 +4459,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt35538033",
     "rating": "7.4",
-    "votes": "208.5K"
+    "votes": "210K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/resident-evil-2026",
@@ -4323,7 +4469,7 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1423191",
     "rating": "74",
-    "votes": "3.1K"
+    "votes": "3.2K"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/resident-evil-2026/",
@@ -4363,8 +4509,8 @@
   "ratings": {
    "IMDb": {
     "url": "https://www.imdb.com/title/tt35669487",
-    "rating": "6.7",
-    "votes": "824"
+    "rating": "6.6",
+    "votes": "836"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/no-rest-for-the-wicked-2026",
@@ -4402,7 +4548,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt35856037",
     "rating": "6.5",
-    "votes": "13.9K"
+    "votes": "14.1K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/your-mother-your-mother-your-mother-2026",
@@ -4411,8 +4557,8 @@
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1437396",
-    "rating": "64",
-    "votes": "170"
+    "rating": "65",
+    "votes": "177"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/your-mother-your-mother-your-mother/",
@@ -4464,8 +4610,8 @@
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1165369",
-    "rating": "78",
-    "votes": "287"
+    "rating": "79",
+    "votes": "293"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/de-gaulle-liberte/",
@@ -4498,7 +4644,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt35866986",
     "rating": "6.2",
-    "votes": "14.9K"
+    "votes": "15.2K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/how-to-rob-a-bank-2026",
@@ -4508,7 +4654,7 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1437511",
     "rating": "67",
-    "votes": "310"
+    "votes": "314"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/how-to-rob-a-bank-2026/",
@@ -4594,7 +4740,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt36303063",
     "rating": "4.7",
-    "votes": "478"
+    "votes": "489"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/unbearable-christmas",
@@ -4632,7 +4778,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt36408401",
     "rating": "7.4",
-    "votes": "33.5K"
+    "votes": "41.7K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/the-further-mis-adventures-of-cliff-booth-2026",
@@ -4642,7 +4788,7 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1457866",
     "rating": "73",
-    "votes": "379"
+    "votes": "467"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/the-further-mis-adventures-of-cliff-booth/",
@@ -4680,22 +4826,22 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt36413910",
     "rating": "6.6",
-    "votes": "17.2K"
+    "votes": "17.4K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/the-mosquito-bowl-2026",
     "rating": "76",
-    "votes": "1.8K"
+    "votes": "2K"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1458300",
     "rating": "73",
-    "votes": "261"
+    "votes": "266"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/the-mosquito-bowl/",
     "rating": "3.2",
-    "votes": "49.1K"
+    "votes": "53.5K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/the_mosquito_bowl",
@@ -4722,7 +4868,7 @@
  "tt36429458": {
   "mediatype": "movie",
   "poster": "https://image.tmdb.org/t/p/w500/5nZVjsCk5tWyyhLGt5U2TxsR85w.jpg",
-  "mdb_score": "7.0",
+  "mdb_score": "7.1",
   "title": "Doing Life (2026)",
   "synopsis": "A single mother and an incarcerated man forge an unlikely bond through heartfelt letters, unlocking a door to redemption, hope and love against all odds.",
   "watch": [
@@ -4733,22 +4879,22 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt36429458",
     "rating": "6.6",
-    "votes": "2.9K"
+    "votes": "3K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/doing-life-2026",
     "rating": "80",
-    "votes": "639"
+    "votes": "647"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1458857",
     "rating": "78",
-    "votes": "132"
+    "votes": "135"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/doing-life-2026/",
     "rating": "3.1",
-    "votes": "10.7K"
+    "votes": "10.9K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/doing_life_2026",
@@ -4757,7 +4903,7 @@
    },
    "Popcorn": {
     "url": "https://www.rottentomatoes.com/m/doing_life_2026",
-    "rating": "79",
+    "rating": "80",
     "votes": "50"
    }
   }
@@ -4774,7 +4920,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt36465142",
     "rating": "3.5",
-    "votes": "101"
+    "votes": "105"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/holy-father-2026",
@@ -4807,7 +4953,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt36482679",
     "rating": "7.0",
-    "votes": "12.1K"
+    "votes": "12.7K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/the-only-living-pickpocket-in-new-york-2026",
@@ -4817,7 +4963,7 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1458099",
     "rating": "70",
-    "votes": "151"
+    "votes": "162"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/the-only-living-pickpocket-in-new-york/",
@@ -4860,7 +5006,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt36583977",
     "rating": "7.3",
-    "votes": "14.9K"
+    "votes": "15K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/forgotten-island-2026",
@@ -4913,7 +5059,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt36586020",
     "rating": "5.3",
-    "votes": "34.6K"
+    "votes": "34.9K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/other-mommy-2026",
@@ -4966,7 +5112,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt36590599",
     "rating": "5.9",
-    "votes": "230"
+    "votes": "233"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/the-scout-2026",
@@ -5003,7 +5149,7 @@
  "tt36789083": {
   "mediatype": "movie",
   "poster": "https://image.tmdb.org/t/p/w500/zQPB0tL1sH1r54EDlqMugYqmcuu.jpg",
-  "mdb_score": "7.2",
+  "mdb_score": "7.4",
   "title": "Atonement (2026)",
   "synopsis": "In the early days of the Iraq War, a split-second decision made by a U.S. Marine during a tense standoff devastates an Iraqi family. Years later, aided by a New Yorker journalist, he seeks to reconcile with the family he destroyed.",
   "watch": [
@@ -5014,17 +5160,17 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt36789083",
     "rating": "6.0",
-    "votes": "514"
+    "votes": "516"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/atonement-2026",
-    "rating": "70",
-    "votes": "41"
+    "rating": "69",
+    "votes": "43"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1484085",
     "rating": "68",
-    "votes": "9"
+    "votes": "10"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/atonement-2026-1/",
@@ -5062,22 +5208,22 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt36823912",
     "rating": "5.7",
-    "votes": "786"
+    "votes": "800"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/the-child-2026",
     "rating": "66",
-    "votes": "177"
+    "votes": "186"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1506401",
-    "rating": "74",
-    "votes": "34"
+    "rating": "72",
+    "votes": "37"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/the-child-2026/",
     "rating": "2.8",
-    "votes": "4.1K"
+    "votes": "4.5K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/the_child_2026",
@@ -5103,7 +5249,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt36834996",
     "rating": "7.8",
-    "votes": "4K"
+    "votes": "4.1K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/all-of-a-sudden-2026",
@@ -5112,8 +5258,8 @@
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1476614",
-    "rating": "79",
-    "votes": "116"
+    "rating": "78",
+    "votes": "118"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/all-of-a-sudden-2026/",
@@ -5156,22 +5302,22 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt36841161",
     "rating": "7.0",
-    "votes": "5K"
+    "votes": "5.1K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/shaun-the-sheep-the-beast-of-mossy-bottom-2026",
     "rating": "76",
-    "votes": "457"
+    "votes": "486"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1477104",
     "rating": "72",
-    "votes": "76"
+    "votes": "77"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/shaun-the-sheep-the-beast-of-mossy-bottom/",
     "rating": "3.6",
-    "votes": "33.3K"
+    "votes": "35.2K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/shaun_the_sheep_the_beast_of_mossy_bottom",
@@ -5191,6 +5337,44 @@
    "RogerEbert": {
     "url": "https://www.rogerebert.com/reviews/shaun-the-sheep-the-beast-of-mossy-bottom-movie-review-2026",
     "rating": "3.0",
+    "votes": null
+   }
+  }
+ },
+ "tt36975519": {
+  "mediatype": "movie",
+  "poster": "https://image.tmdb.org/t/p/w500/akMSRVUZRBZlR9nzbEhRPoQ4xSu.jpg",
+  "mdb_score": "2.7",
+  "title": "The Nice Ones (2026)",
+  "synopsis": "When Kate joins her boyfriend’s friends at a remote countryside retreat, old wounds resurface as strange lights appear in the sky. As unease grows, members of the group begin to change—becoming unnervingly calm, kind, and “nice.” Dismissed as unstable, Kate struggles to convince the others something is wrong before the force behind it spreads.",
+  "watch": [
+   "Apple TV Store"
+  ],
+  "age": null,
+  "ratings": {
+   "IMDb": {
+    "url": "https://www.imdb.com/title/tt36975519",
+    "rating": "3.7",
+    "votes": "612"
+   },
+   "Trakt": {
+    "url": "https://trakt.tv/movies/the-nice-ones-2026",
+    "rating": "55",
+    "votes": "93"
+   },
+   "TMDb": {
+    "url": "https://www.themoviedb.org/movie/1767073",
+    "rating": "57",
+    "votes": "13"
+   },
+   "Letterboxd": {
+    "url": "https://letterboxd.com/film/the-nice-ones-2026/",
+    "rating": "2.7",
+    "votes": "381"
+   },
+   "Tomatoes": {
+    "url": "https://www.rottentomatoes.com/m/the_nice_ones",
+    "rating": null,
     "votes": null
    }
   }
@@ -5315,7 +5499,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt37020296",
     "rating": "6.5",
-    "votes": "3.2K"
+    "votes": "3.3K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/gentle-monster-2026",
@@ -5444,7 +5628,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt37070354",
     "rating": "5.0",
-    "votes": "3K"
+    "votes": "3.1K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/the-storm-2026",
@@ -5485,7 +5669,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt37118301",
     "rating": "7.6",
-    "votes": "5.4K"
+    "votes": "5.5K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/minotaur-2026",
@@ -5495,7 +5679,7 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/848700",
     "rating": "74",
-    "votes": "82"
+    "votes": "83"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/minotaur-2026/",
@@ -5565,7 +5749,7 @@
  "tt37267166": {
   "mediatype": "movie",
   "poster": "https://image.tmdb.org/t/p/w500/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
-  "mdb_score": "5.6",
+  "mdb_score": "5.5",
   "title": "The Hunchback, Soul of Paris (2026)",
   "synopsis": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
   "watch": [
@@ -5576,22 +5760,22 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt37267166",
     "rating": "6.0",
-    "votes": "6.4K"
+    "votes": "6.5K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/the-hunchback-soul-of-paris-2026",
     "rating": "66",
-    "votes": "887"
+    "votes": "915"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1480665",
     "rating": "65",
-    "votes": "228"
+    "votes": "232"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/the-hunchback-soul-of-paris/",
     "rating": "2.5",
-    "votes": "31.3K"
+    "votes": "32.4K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/the_hunchback_soul_of_paris",
@@ -5600,7 +5784,7 @@
    },
    "Popcorn": {
     "url": "https://www.rottentomatoes.com/m/the_hunchback_soul_of_paris",
-    "rating": "39",
+    "rating": "38",
     "votes": "50"
    }
   }
@@ -5619,7 +5803,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt37281055",
     "rating": "6.5",
-    "votes": "31.7K"
+    "votes": "31.8K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/buddy-2026",
@@ -5629,7 +5813,7 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1514026",
     "rating": "66",
-    "votes": "402"
+    "votes": "403"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/buddy-2026/",
@@ -5671,8 +5855,8 @@
   "ratings": {
    "IMDb": {
     "url": "https://www.imdb.com/title/tt37304295",
-    "rating": "7.3",
-    "votes": "8.5K"
+    "rating": "7.2",
+    "votes": "8.9K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/fatherland-2026",
@@ -5682,7 +5866,7 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1437696",
     "rating": "71",
-    "votes": "150"
+    "votes": "154"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/fatherland-2026/",
@@ -5758,22 +5942,22 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt37510326",
     "rating": "6.5",
-    "votes": "20.7K"
+    "votes": "20.9K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/the-social-reckoning-2026",
     "rating": "70",
-    "votes": "2.1K"
+    "votes": "2.2K"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1281331",
     "rating": "67",
-    "votes": "338"
+    "votes": "343"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/the-social-reckoning/",
     "rating": "3.0",
-    "votes": "201.7K"
+    "votes": "206.3K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/the_social_reckoning",
@@ -5821,12 +6005,12 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1507696",
     "rating": "61",
-    "votes": "303"
+    "votes": "307"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/apocalypse-z-new-world/",
     "rating": "2.3",
-    "votes": "16.7K"
+    "votes": "17.1K"
    }
   }
  },
@@ -5844,7 +6028,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt37593192",
     "rating": "5.7",
-    "votes": "18K"
+    "votes": "18.7K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/bad-day-2026",
@@ -5853,8 +6037,8 @@
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1515392",
-    "rating": "62",
-    "votes": "270"
+    "rating": "63",
+    "votes": "296"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/bad-day-2026-1/",
@@ -5902,7 +6086,7 @@
    "Trakt": {
     "url": "https://trakt.tv/movies/allen-2026",
     "rating": "65",
-    "votes": "604"
+    "votes": "620"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1518204",
@@ -5912,7 +6096,7 @@
    "Letterboxd": {
     "url": "https://letterboxd.com/film/allen-2026/",
     "rating": "2.6",
-    "votes": "7K"
+    "votes": "7.3K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/allen",
@@ -5940,7 +6124,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt37775809",
     "rating": "6.1",
-    "votes": "811"
+    "votes": "817"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/the-musical-2026",
@@ -5993,31 +6177,31 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt37803364",
     "rating": "7.5",
-    "votes": "10.6K"
+    "votes": "10.8K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/possible-love-2026",
-    "rating": "73",
-    "votes": "516"
+    "rating": "74",
+    "votes": "576"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1483525",
     "rating": "74",
-    "votes": "178"
+    "votes": "182"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/possible-love/",
     "rating": "4.1",
-    "votes": "91.4K"
+    "votes": "100.3K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/possible_love",
-    "rating": "96",
-    "votes": "137"
+    "rating": "95",
+    "votes": "138"
    },
    "Popcorn": {
     "url": "https://www.rottentomatoes.com/m/possible_love",
-    "rating": "79",
+    "rating": "80",
     "votes": "100"
    },
    "Metacritic": {
@@ -6051,7 +6235,7 @@
    "Trakt": {
     "url": "https://trakt.tv/movies/the-sun-never-sets-2026",
     "rating": "64",
-    "votes": "138"
+    "votes": "142"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1490214",
@@ -6061,7 +6245,7 @@
    "Letterboxd": {
     "url": "https://letterboxd.com/film/the-sun-never-sets-2026/",
     "rating": "3.3",
-    "votes": "7K"
+    "votes": "7.2K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/the_sun_never_sets_2026",
@@ -6070,7 +6254,7 @@
    },
    "Popcorn": {
     "url": "https://www.rottentomatoes.com/m/the_sun_never_sets_2026",
-    "rating": "62",
+    "rating": "63",
     "votes": "50"
    },
    "Metacritic": {
@@ -6099,7 +6283,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt37853455",
     "rating": "6.0",
-    "votes": "22.2K"
+    "votes": "22.4K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/one-night-only-2026",
@@ -6141,7 +6325,7 @@
  "tt37961714": {
   "mediatype": "movie",
   "poster": "https://image.tmdb.org/t/p/w500/chZa8Jd9kSDj11bekGjwwotFPEw.jpg",
-  "mdb_score": "6.3",
+  "mdb_score": "6.0",
   "title": "Surviving Hurricane Otis (2026)",
   "synopsis": "Two estranged brothers struggle to survive Hurricane Otis in Acapulco, where their bond and courage turn adversity into hope.",
   "watch": [
@@ -6157,17 +6341,17 @@
    "Trakt": {
     "url": "https://trakt.tv/movies/surviving-hurricane-otis-2026",
     "rating": "64",
-    "votes": "532"
+    "votes": "537"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1780005",
     "rating": "72",
-    "votes": "158"
+    "votes": "159"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/surviving-hurricane-otis/",
     "rating": "2.7",
-    "votes": "10.5K"
+    "votes": "10.6K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/surviving_hurricane_otis",
@@ -6190,7 +6374,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt38058097",
     "rating": "8.0",
-    "votes": "10.8K"
+    "votes": "11.5K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/club-kid-2026",
@@ -6199,8 +6383,8 @@
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1585239",
-    "rating": "78",
-    "votes": "161"
+    "rating": "77",
+    "votes": "165"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/club-kid/",
@@ -6243,7 +6427,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt38213251",
     "rating": "5.5",
-    "votes": "9K"
+    "votes": "9.1K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/heartland-2026",
@@ -6253,12 +6437,12 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1543469",
     "rating": "61",
-    "votes": "171"
+    "votes": "178"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/heartland-2026/",
     "rating": "2.5",
-    "votes": "17.6K"
+    "votes": "18.4K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/heartland_2026",
@@ -6301,22 +6485,22 @@
    "Trakt": {
     "url": "https://trakt.tv/movies/best-pancakes-in-the-county-2026",
     "rating": "65",
-    "votes": "311"
+    "votes": "326"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1615596",
     "rating": "58",
-    "votes": "32"
+    "votes": "33"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/best-pancakes-in-the-county/",
     "rating": "2.7",
-    "votes": "1.5K"
+    "votes": "1.6K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/best_pancakes_in_the_county",
-    "rating": "31",
-    "votes": "26"
+    "rating": "30",
+    "votes": "27"
    },
    "Metacritic": {
     "url": "https://www.metacritic.com/movie/best-pancakes-in-the-county",
@@ -6353,8 +6537,8 @@
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1559980",
-    "rating": "73",
-    "votes": "37"
+    "rating": "74",
+    "votes": "38"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/the-gospel-of-christmas/",
@@ -6382,12 +6566,12 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt38453653",
     "rating": "3.5",
-    "votes": "248"
+    "votes": "251"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/the-exit-state-2026",
-    "rating": "52",
-    "votes": "50"
+    "rating": "53",
+    "votes": "46"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1727317",
@@ -6397,7 +6581,7 @@
    "Letterboxd": {
     "url": "https://letterboxd.com/film/the-exit-state/",
     "rating": "3.0",
-    "votes": "294"
+    "votes": "304"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/the_exit_state",
@@ -6425,12 +6609,12 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt38504402",
     "rating": "6.4",
-    "votes": "621"
+    "votes": "624"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/you-me-us-2026",
     "rating": "67",
-    "votes": "137"
+    "votes": "139"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1541477",
@@ -6440,7 +6624,7 @@
    "Letterboxd": {
     "url": "https://letterboxd.com/film/you-me-us-2026/",
     "rating": "3.2",
-    "votes": "1.8K"
+    "votes": "1.9K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/you_me_us_2026",
@@ -6452,7 +6636,7 @@
  "tt38515310": {
   "mediatype": "movie",
   "poster": "https://image.tmdb.org/t/p/w500/6oDHMvftbOvaqL6q93hdm97gxL4.jpg",
-  "mdb_score": "6.5",
+  "mdb_score": "6.4",
   "title": "A Dog's Perfect Christmas (2026)",
   "synopsis": "When a medical emergency pulls the Goss family apart, determined dog Winstead will do all he can to bring his humans back together before Christmas Eve.",
   "watch": [
@@ -6463,22 +6647,22 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt38515310",
     "rating": "6.4",
-    "votes": "8.6K"
+    "votes": "8.8K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/a-dog-s-perfect-christmas-2026",
     "rating": "77",
-    "votes": "1.2K"
+    "votes": "1.4K"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1570488",
     "rating": "68",
-    "votes": "161"
+    "votes": "167"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/a-dogs-perfect-christmas/",
-    "rating": "2.8",
-    "votes": "40.2K"
+    "rating": "2.7",
+    "votes": "45.4K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/a_dogs_perfect_christmas",
@@ -6487,7 +6671,7 @@
    },
    "Popcorn": {
     "url": "https://www.rottentomatoes.com/m/a_dogs_perfect_christmas",
-    "rating": "88",
+    "rating": "87",
     "votes": "500"
    }
   }
@@ -6506,27 +6690,27 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt38589433",
     "rating": "6.5",
-    "votes": "4.9K"
+    "votes": "5K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/never-after-dark-2026",
     "rating": "70",
-    "votes": "510"
+    "votes": "545"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1629051",
-    "rating": "69",
-    "votes": "73"
+    "rating": "68",
+    "votes": "77"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/never-after-dark/",
     "rating": "3.5",
-    "votes": "30.4K"
+    "votes": "32.4K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/never_after_dark",
     "rating": "98",
-    "votes": "64"
+    "votes": "65"
    },
    "Popcorn": {
     "url": "https://www.rottentomatoes.com/m/never_after_dark",
@@ -6559,7 +6743,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt38672588",
     "rating": "5.4",
-    "votes": "7.7K"
+    "votes": "7.8K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/masterplan-2026",
@@ -6596,7 +6780,7 @@
  "tt38686316": {
   "mediatype": "movie",
   "poster": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-  "mdb_score": "5.6",
+  "mdb_score": "5.5",
   "title": "Ghost Soldier (2026)",
   "synopsis": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
   "watch": [
@@ -6606,23 +6790,23 @@
   "ratings": {
    "IMDb": {
     "url": "https://www.imdb.com/title/tt38686316",
-    "rating": "6.3",
-    "votes": "3.4K"
+    "rating": "6.1",
+    "votes": "4.5K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/ghost-soldier-2026",
-    "rating": "76",
-    "votes": "1.2K"
+    "rating": "75",
+    "votes": "1.6K"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1562642",
-    "rating": "77",
-    "votes": "153"
+    "rating": "76",
+    "votes": "188"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/ghost-soldier/",
     "rating": "2.5",
-    "votes": "8.3K"
+    "votes": "9.1K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/ghost_soldier",
@@ -6657,23 +6841,23 @@
   "ratings": {
    "IMDb": {
     "url": "https://www.imdb.com/title/tt38773219",
-    "rating": "7.2",
-    "votes": "28.6K"
+    "rating": "7.1",
+    "votes": "29.2K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/ebenezer-2026",
     "rating": "76",
-    "votes": "2.4K"
+    "votes": "2.7K"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1567605",
     "rating": "75",
-    "votes": "421"
+    "votes": "440"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/ebenezer-2026/",
     "rating": "3.2",
-    "votes": "204.6K"
+    "votes": "209.1K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/ebenezer_2026",
@@ -6711,22 +6895,22 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt38793125",
     "rating": "5.7",
-    "votes": "4.4K"
+    "votes": "4.5K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/collision-course-2026",
     "rating": "63",
-    "votes": "1K"
+    "votes": "1.1K"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1571955",
-    "rating": "61",
-    "votes": "163"
+    "rating": "62",
+    "votes": "165"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/collision-course-2026-1/",
     "rating": "2.5",
-    "votes": "14.3K"
+    "votes": "14.9K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/collision_course_2026",
@@ -6737,7 +6921,7 @@
  },
  "tt38807532": {
   "mediatype": "movie",
-  "poster": "https://image.tmdb.org/t/p/w500/fCzWH8gImd5oAmT5d89fPw66IsA.jpg",
+  "poster": "https://image.tmdb.org/t/p/w500/dVQprZjK7IRPcjhFp5awf4PWCCx.jpg",
   "mdb_score": "7.8",
   "title": "Batman: Knightfall Part 2: Knightquest (2026)",
   "synopsis": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
@@ -6749,22 +6933,22 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt38807532",
     "rating": "7.3",
-    "votes": "3.3K"
+    "votes": "3.5K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/batman-knightfall-part-2-knightquest-2026",
     "rating": "80",
-    "votes": "923"
+    "votes": "1K"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1389765",
-    "rating": "77",
-    "votes": "61"
+    "rating": "78",
+    "votes": "67"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/batman-knightfall-part-2-knightquest/",
     "rating": "3.5",
-    "votes": "19.3K"
+    "votes": "21.5K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/batman_knightfall_part_2_knightquest",
@@ -6792,7 +6976,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt38884617",
     "rating": "6.8",
-    "votes": "5.1K"
+    "votes": "5.7K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/give-me-some-sugah-2026",
@@ -6802,7 +6986,7 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1559982",
     "rating": "76",
-    "votes": "96"
+    "votes": "103"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/give-me-some-sugah/",
@@ -6834,28 +7018,28 @@
  "tt38958590": {
   "mediatype": "movie",
   "poster": "https://image.tmdb.org/t/p/w500/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg",
-  "mdb_score": null,
+  "mdb_score": "4.0",
   "title": "Mission: Cross 2 (2026)",
   "synopsis": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
   "watch": [
    "Netflix"
   ],
-  "age": null,
+  "age": "15+",
   "ratings": {
    "IMDb": {
     "url": "https://www.imdb.com/title/tt38958590",
-    "rating": "6.0",
-    "votes": "202"
+    "rating": "5.9",
+    "votes": "309"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/mission-cross-2-2026",
-    "rating": "71",
-    "votes": "39"
+    "rating": "69",
+    "votes": "94"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1579433",
-    "rating": "69",
-    "votes": "16"
+    "rating": "72",
+    "votes": "20"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/mission-cross-2/",
@@ -6883,22 +7067,22 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt38973703",
     "rating": "7.5",
-    "votes": "26.1K"
+    "votes": "28.2K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/proxies-2026",
     "rating": "82",
-    "votes": "2.8K"
+    "votes": "3.1K"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1623160",
     "rating": "77",
-    "votes": "432"
+    "votes": "451"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/proxies-2026/",
     "rating": "3.7",
-    "votes": "89.4K"
+    "votes": "103.9K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/proxies",
@@ -6926,7 +7110,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt38999812",
     "rating": "4.9",
-    "votes": "702"
+    "votes": "707"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/the-birthday-gift-2026-10-30",
@@ -6964,7 +7148,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt39107065",
     "rating": "5.7",
-    "votes": "417"
+    "votes": "423"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/my-crazy-feminist-girlfriend-2026",
@@ -6995,14 +7179,14 @@
   "title": "Holiday Ever After: A Disney World Wish Come True (2026)",
   "synopsis": "After a bad blind date, Lindsey and Philip both end up at Walt Disney World Resort, where a Christmas wish takes them from never ever to ever after.",
   "watch": [
-   "Hulu"
+   "Disney Plus"
   ],
   "age": "7+",
   "ratings": {
    "IMDb": {
     "url": "https://www.imdb.com/title/tt39126701",
     "rating": "5.9",
-    "votes": "3.6K"
+    "votes": "3.7K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/holiday-ever-after-a-disney-world-wish-come-true-2026",
@@ -7034,11 +7218,11 @@
  "tt39219651": {
   "mediatype": "movie",
   "poster": "https://image.tmdb.org/t/p/w500/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
-  "mdb_score": "4.5",
+  "mdb_score": "4.7",
   "title": "The 12 Dates of Christmas (2026)",
   "synopsis": "Christina Walker, a successful shop owner who has devoted her energy to her career at the expense of her dating life, goes on 12 dates in the 12 weeks leading up to Christmas hoping to find Mr. Right.",
   "watch": [
-   "Hulu"
+   "Disney Plus"
   ],
   "age": "12+",
   "ratings": {
@@ -7050,17 +7234,17 @@
    "Trakt": {
     "url": "https://trakt.tv/movies/the-12-dates-of-christmas-2026",
     "rating": "60",
-    "votes": "689"
+    "votes": "725"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1600653",
-    "rating": "48",
-    "votes": "8"
+    "rating": "53",
+    "votes": "11"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/the-12-dates-of-christmas/",
     "rating": "1.9",
-    "votes": "35.7K"
+    "votes": "36.8K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/the_12_dates_of_christmas",
@@ -7069,7 +7253,7 @@
    },
    "Popcorn": {
     "url": "https://www.rottentomatoes.com/m/the_12_dates_of_christmas",
-    "rating": "32",
+    "rating": "33",
     "votes": "100"
    }
   }
@@ -7077,7 +7261,7 @@
  "tt39313557": {
   "mediatype": "movie",
   "poster": "https://image.tmdb.org/t/p/w500/9kHrUoPF2rl5Hj0QMquAy3xznXT.jpg",
-  "mdb_score": "4.9",
+  "mdb_score": "4.8",
   "title": "The Christmas Switch (2026)",
   "synopsis": "Craving a change of pace, work-hard-play-hard city girl Freddie swaps lives with her homebody sister Mattie at Christmas time, only to unwrap a whole new kind of mess.",
   "watch": [
@@ -7088,22 +7272,22 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt39313557",
     "rating": "5.4",
-    "votes": "5.3K"
+    "votes": "5.4K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/the-christmas-switch-2026",
     "rating": "62",
-    "votes": "752"
+    "votes": "842"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1757174",
     "rating": "61",
-    "votes": "142"
+    "votes": "154"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/the-christmas-switch-2026/",
     "rating": "2.2",
-    "votes": "32.2K"
+    "votes": "35.2K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/the_christmas_switch_2026",
@@ -7112,7 +7296,7 @@
    },
    "Popcorn": {
     "url": "https://www.rottentomatoes.com/m/the_christmas_switch_2026",
-    "rating": "25",
+    "rating": "22",
     "votes": "50"
    }
   }
@@ -7131,7 +7315,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt39316936",
     "rating": "5.7",
-    "votes": "12K"
+    "votes": "12.2K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/clashing-through-the-snow-2026",
@@ -7140,8 +7324,8 @@
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1611767",
-    "rating": "61",
-    "votes": "223"
+    "rating": "60",
+    "votes": "224"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/clashing-through-the-snow/",
@@ -7171,8 +7355,8 @@
   "ratings": {
    "IMDb": {
     "url": "https://www.imdb.com/title/tt39328391",
-    "rating": "7.3",
-    "votes": "2.6K"
+    "rating": "7.4",
+    "votes": "2.7K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/coward-2026",
@@ -7182,7 +7366,7 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1437981",
     "rating": "74",
-    "votes": "47"
+    "votes": "48"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/coward-2026/",
@@ -7215,7 +7399,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt39370903",
     "rating": "5.2",
-    "votes": "399"
+    "votes": "403"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/secrets-2026",
@@ -7224,8 +7408,8 @@
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1616675",
-    "rating": "76",
-    "votes": "20"
+    "rating": "75",
+    "votes": "21"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/secrets-2026/",
@@ -7263,7 +7447,7 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1616687",
     "rating": "68",
-    "votes": "113"
+    "votes": "115"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/never-surrender-2026/",
@@ -7291,7 +7475,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt39379537",
     "rating": "3.8",
-    "votes": "857"
+    "votes": "901"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/crappy-birthday-to-you",
@@ -7318,7 +7502,7 @@
  "tt39384188": {
   "mediatype": "movie",
   "poster": "https://image.tmdb.org/t/p/w500/gZr9x7N980CwcOrTYyY90Y8vokf.jpg",
-  "mdb_score": null,
+  "mdb_score": "2.4",
   "title": "Revenge (2026)",
   "synopsis": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance.",
   "watch": [
@@ -7328,18 +7512,18 @@
   "ratings": {
    "IMDb": {
     "url": "https://www.imdb.com/title/tt39384188",
-    "rating": "4.2",
-    "votes": "146"
+    "rating": "4.3",
+    "votes": "205"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/revenge-1344721",
-    "rating": "63",
-    "votes": "46"
+    "rating": "57",
+    "votes": "74"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1620334",
     "rating": "50",
-    "votes": "7"
+    "votes": "15"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/revenge-2026-2/",
@@ -7362,7 +7546,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt39384300",
     "rating": "6.2",
-    "votes": "669"
+    "votes": "673"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/less-of-a-stranger-2026",
@@ -7400,7 +7584,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt39385923",
     "rating": "6.0",
-    "votes": "316"
+    "votes": "333"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/campioni",
@@ -7410,7 +7594,7 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1620662",
     "rating": "71",
-    "votes": "34"
+    "votes": "39"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/the-champs/",
@@ -7438,7 +7622,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt39396318",
     "rating": "5.9",
-    "votes": "2.8K"
+    "votes": "2.9K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/permafrost-1348602",
@@ -7514,24 +7698,24 @@
    "Trakt": {
     "url": "https://trakt.tv/movies/the-good-lawyer-2026",
     "rating": "72",
-    "votes": "299"
+    "votes": "310"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1616419",
-    "rating": "66",
-    "votes": "120"
+    "rating": "65",
+    "votes": "121"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/the-good-lawyer/",
     "rating": "3.2",
-    "votes": "11.8K"
+    "votes": "12.5K"
    }
   }
  },
  "tt39631280": {
   "mediatype": "movie",
   "poster": "https://image.tmdb.org/t/p/w500/e4N7M52cBbyi24xLga8yI6yt1u1.jpg",
-  "mdb_score": "5.7",
+  "mdb_score": "5.8",
   "title": "Gajab Raat (2026)",
   "synopsis": "A corrupt, troubled cop's night spirals out of control when a reluctant act of mercy toward an injured girl pulls him into a deadly web of crime.",
   "watch": [
@@ -7547,7 +7731,7 @@
    "Trakt": {
     "url": "https://trakt.tv/movies/gajab-raat-2026",
     "rating": "64",
-    "votes": "184"
+    "votes": "193"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1453407",
@@ -7557,7 +7741,7 @@
    "Letterboxd": {
     "url": "https://letterboxd.com/film/gajab-raat/",
     "rating": "2.7",
-    "votes": "2.8K"
+    "votes": "2.9K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/gajab_raat",
@@ -7569,7 +7753,7 @@
  "tt39750664": {
   "mediatype": "movie",
   "poster": "https://image.tmdb.org/t/p/w500/rve2a7JXJbXivl0JakEWgc9Fhwh.jpg",
-  "mdb_score": "2.1",
+  "mdb_score": "2.2",
   "title": "Overacting (2026)",
   "synopsis": "When her father's memories as a retired top cop resurface, a struggling actress stages wild missions to keep him from pursuing his elusive archnemesis.",
   "watch": [
@@ -7584,8 +7768,8 @@
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/overacting-2026",
-    "rating": "57",
-    "votes": "34"
+    "rating": "58",
+    "votes": "35"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1630420",
@@ -7595,7 +7779,7 @@
    "Letterboxd": {
     "url": "https://letterboxd.com/film/overacting/",
     "rating": "3.1",
-    "votes": "566"
+    "votes": "580"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/overacting",
@@ -7623,17 +7807,17 @@
    "Trakt": {
     "url": "https://trakt.tv/movies/angel-and-the-badman-2026",
     "rating": "70",
-    "votes": "242"
+    "votes": "246"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1669915",
     "rating": "80",
-    "votes": "37"
+    "votes": "38"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/angel-and-the-badman-2026/",
     "rating": "2.5",
-    "votes": "1.4K"
+    "votes": "1.5K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/angel_and_the_badman_2026",
@@ -7755,7 +7939,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt40311603",
     "rating": "7.4",
-    "votes": "4.7K"
+    "votes": "4.8K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/ghosts-the-possession-of-button-house-2026",
@@ -7764,7 +7948,7 @@
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1643567",
-    "rating": "72",
+    "rating": "73",
     "votes": "54"
    },
    "Letterboxd": {
@@ -7782,7 +7966,7 @@
  "tt40657922": {
   "mediatype": "movie",
   "poster": "https://image.tmdb.org/t/p/w500/9dpeXqhwW0aEFTILBJBVTl9J438.jpg",
-  "mdb_score": "4.9",
+  "mdb_score": "4.0",
   "title": "Omega (2026)",
   "synopsis": "After surviving a catastrophic tsunami, Raven is exiled to a remote prison island inhabited by colossal creatures known as Omegas. But when a new terror emerges, she must stop history from repeating itself - even if it costs her freedom.",
   "watch": [
@@ -7793,22 +7977,22 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt40657922",
     "rating": "3.2",
-    "votes": "3.2K"
+    "votes": "3.3K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/omega-2026-10-29",
     "rating": "59",
-    "votes": "238"
+    "votes": "270"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1796104",
     "rating": "56",
-    "votes": "28"
+    "votes": "29"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/omega-2026/",
-    "rating": null,
-    "votes": null
+    "rating": "2.5",
+    "votes": "210"
    }
   }
  },
@@ -7826,7 +8010,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt42588704",
     "rating": "4.2",
-    "votes": "876"
+    "votes": "891"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/christmas-at-the-kringles-2026",
@@ -7874,12 +8058,12 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt42940046",
     "rating": "3.5",
-    "votes": "215"
+    "votes": "219"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/on-the-last-day-of-christmas",
     "rating": "48",
-    "votes": "34"
+    "votes": "36"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1828828",
@@ -7889,7 +8073,7 @@
    "Letterboxd": {
     "url": "https://letterboxd.com/film/on-the-last-day-of-christmas/",
     "rating": "2.7",
-    "votes": "264"
+    "votes": "270"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/on_the_last_day_of_christmas",
@@ -7912,7 +8096,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt43655467",
     "rating": "5.0",
-    "votes": "17.4K"
+    "votes": "17.5K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/ali-g-who-iz-i-2026",
@@ -8051,7 +8235,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt45368240",
     "rating": "8.6",
-    "votes": "103K"
+    "votes": "104.4K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/you-can-see-everything-2026",
@@ -8061,7 +8245,7 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1765072",
     "rating": "82",
-    "votes": "669"
+    "votes": "684"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/you-can-see-everything/",
@@ -8131,7 +8315,7 @@
  "tt45862036": {
   "mediatype": "movie",
   "poster": "https://image.tmdb.org/t/p/w500/y0kQOCIydocmtlJTNns83zEKPjv.jpg",
-  "mdb_score": "2.3",
+  "mdb_score": "2.7",
   "title": "Another Disaster Holiday (2026)",
   "synopsis": "When his ex's new beau wins over his kids, jinxed dad Joseph hatches a chaotic plan to crash their vacation using his wife's babymoon as perfect cover.",
   "watch": [
@@ -8141,26 +8325,64 @@
   "ratings": {
    "IMDb": {
     "url": "https://www.imdb.com/title/tt45862036",
-    "rating": "3.6",
-    "votes": "152"
+    "rating": "3.7",
+    "votes": "158"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/another-disaster-holiday",
     "rating": "62",
-    "votes": "42"
+    "votes": "51"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1780021",
-    "rating": "71",
-    "votes": "8"
+    "rating": "62",
+    "votes": "12"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/another-disaster-holiday/",
-    "rating": "2.6",
-    "votes": "745"
+    "rating": "2.5",
+    "votes": "847"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/another_disaster_holiday",
+    "rating": null,
+    "votes": null
+   }
+  }
+ },
+ "tt46060457": {
+  "mediatype": "movie",
+  "poster": "https://image.tmdb.org/t/p/w500/hCALD2uCetzUjj40k8TUMnsA397.jpg",
+  "mdb_score": "3.8",
+  "title": "The Swan: Behind the Mirror (2026)",
+  "synopsis": "A look at the controversial 2004 reality series The Swan, which took self-proclaimed 'ugly ducklings' and set out to make them... not that.",
+  "watch": [
+   "Hulu"
+  ],
+  "age": "14+",
+  "ratings": {
+   "IMDb": {
+    "url": "https://www.imdb.com/title/tt46060457",
+    "rating": "6.3",
+    "votes": "553"
+   },
+   "Trakt": {
+    "url": "https://trakt.tv/movies/the-swan-behind-the-mirror-2026",
+    "rating": "72",
+    "votes": "81"
+   },
+   "TMDb": {
+    "url": "https://www.themoviedb.org/movie/1646945",
+    "rating": "72",
+    "votes": "8"
+   },
+   "Letterboxd": {
+    "url": "https://letterboxd.com/film/the-swan-behind-the-mirror/",
+    "rating": "3.1",
+    "votes": "3K"
+   },
+   "Tomatoes": {
+    "url": "https://www.rottentomatoes.com/m/the_swan_behind_the_mirror",
     "rating": null,
     "votes": null
    }
@@ -8184,8 +8406,8 @@
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/reporting-live-2026",
-    "rating": "59",
-    "votes": "88"
+    "rating": "60",
+    "votes": "89"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1389172",
@@ -8195,7 +8417,7 @@
    "Letterboxd": {
     "url": "https://letterboxd.com/film/reporting-live-2026/",
     "rating": "3.0",
-    "votes": "792"
+    "votes": "802"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/reporting_live",
@@ -8207,7 +8429,7 @@
  "tt47791876": {
   "mediatype": "movie",
   "poster": "https://image.tmdb.org/t/p/w500/9wZAvvAZgwp2Lxbhjkp9N6HHJBm.jpg",
-  "mdb_score": "6.5",
+  "mdb_score": "7.7",
   "title": "Snoopy Presents: 12 Days of Snoopy (2026)",
   "synopsis": "Eager to get off Santa's naughty list, Snoopy goes all out to be the nicest beagle in town.",
   "watch": [
@@ -8218,22 +8440,22 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt47791876",
     "rating": "7.2",
-    "votes": "741"
+    "votes": "760"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/snoopy-presents-12-days-of-snoopy-2026",
     "rating": "79",
-    "votes": "246"
+    "votes": "278"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1780407",
     "rating": "78",
-    "votes": "47"
+    "votes": "52"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/snoopy-presents-12-days-of-snoopy/",
     "rating": "4.0",
-    "votes": "9.7K"
+    "votes": "13.3K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/snoopy_presents_12_days_of_snoopy",
@@ -8245,9 +8467,9 @@
  "tt48503221": {
   "mediatype": "movie",
   "poster": "https://image.tmdb.org/t/p/w500/yvlY5yqMKDZRbLe5XrCRi9dOAr3.jpg",
-  "mdb_score": "4.6",
+  "mdb_score": "4.7",
   "title": "Diary of a Wimpy Kid Christmas: The Getaway (2026)",
-  "synopsis": "With the stress of the holidays fast approaching, the Heffley family—to Greg's dismay—makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
+  "synopsis": "With the stress of the holidays fast approaching, the Heffley family — to Greg’s dismay — makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it’s cracked up to be. Can their trip be saved, or will their island getaway end in disaster?",
   "watch": [
    "Disney Plus"
   ],
@@ -8256,22 +8478,22 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt48503221",
     "rating": "5.3",
-    "votes": "658"
+    "votes": "676"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/diary-of-a-wimpy-kid-christmas-the-getaway-2026",
-    "rating": "70",
-    "votes": "133"
+    "rating": "69",
+    "votes": "140"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1519780",
-    "rating": "65",
-    "votes": "22"
+    "rating": "67",
+    "votes": "23"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/diary-of-a-wimpy-kid-christmas-the-getaway/",
     "rating": "2.4",
-    "votes": "6.3K"
+    "votes": "6.5K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/diary_of_a_wimpy_kid_christmas_the_getaway",
@@ -8294,7 +8516,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt50016818",
     "rating": "5.3",
-    "votes": "1K"
+    "votes": "1.1K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/last-dinner-2026",
@@ -8332,7 +8554,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt50107649",
     "rating": "5.9",
-    "votes": "523"
+    "votes": "525"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/dilwali-diwali-2026",
@@ -8370,7 +8592,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt50289081",
     "rating": "2.8",
-    "votes": "58"
+    "votes": "61"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/true-to-the-game-quadir-s-redemption-2026",
@@ -8397,7 +8619,7 @@
  "tt50901529": {
   "mediatype": "movie",
   "poster": "https://image.tmdb.org/t/p/w500/5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg",
-  "mdb_score": "3.1",
+  "mdb_score": "3.2",
   "title": "Fraggle Rock: A Holiday Gift (2026)",
   "synopsis": "It's the holiday season in Fraggle Rock, and Wembley can't wait to spread cheer as the Spirit Captain. But when the festive spirit starts fading, Wembley sets out to discover what truly makes the season special.",
   "watch": [
@@ -8407,13 +8629,13 @@
   "ratings": {
    "IMDb": {
     "url": "https://www.imdb.com/title/tt50901529",
-    "rating": "6.0",
-    "votes": "178"
+    "rating": "5.9",
+    "votes": "184"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/fraggle-rock-a-holiday-gift-2026",
-    "rating": "72",
-    "votes": "64"
+    "rating": "70",
+    "votes": "69"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1801852",
@@ -8422,8 +8644,8 @@
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/fraggle-rock-a-holiday-gift/",
-    "rating": "3.4",
-    "votes": "675"
+    "rating": "3.3",
+    "votes": "703"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/fraggle_rock_a_holiday_gift",
@@ -8446,7 +8668,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt51547785",
     "rating": "4.4",
-    "votes": "121"
+    "votes": "122"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/the-faithful-gathering-2026",
@@ -8484,22 +8706,22 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt6262770",
     "rating": "7.4",
-    "votes": "24.1K"
+    "votes": "24.2K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/tenzing-2026",
     "rating": "79",
-    "votes": "2.9K"
+    "votes": "3K"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1288069",
-    "rating": "81",
-    "votes": "373"
+    "rating": "80",
+    "votes": "378"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/tenzing/",
     "rating": "3.7",
-    "votes": "48.8K"
+    "votes": "50.7K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/tenzing",
@@ -8537,7 +8759,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt6611324",
     "rating": "6.1",
-    "votes": "21.8K"
+    "votes": "22.2K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/guarding-stars-2026",
@@ -8547,7 +8769,7 @@
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1551025",
     "rating": "66",
-    "votes": "362"
+    "votes": "368"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/guarding-stars/",
@@ -8585,22 +8807,22 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt7526136",
     "rating": "7.0",
-    "votes": "86.5K"
+    "votes": "87.8K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/heart-of-the-beast-2026",
     "rating": "78",
-    "votes": "10.2K"
+    "votes": "10.7K"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1263337",
-    "rating": "79",
-    "votes": "1.6K"
+    "rating": "78",
+    "votes": "1.7K"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/heart-of-the-beast-2026/",
     "rating": "3.3",
-    "votes": "281.9K"
+    "votes": "296.6K"
    },
    "Tomatoes": {
     "url": "https://www.rottentomatoes.com/m/heart_of_the_beast",
@@ -8638,7 +8860,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt9174288",
     "rating": "5.2",
-    "votes": "523"
+    "votes": "531"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/let-s-have-kids-2026",
@@ -8676,7 +8898,7 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt9213874",
     "rating": "6.1",
-    "votes": "8.7K"
+    "votes": "8.9K"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/breeder-2026",
@@ -8713,7 +8935,7 @@
  "tt9219630": {
   "mediatype": "movie",
   "poster": "https://image.tmdb.org/t/p/w500/aJdGySccVwjH0F4QMbNziOnIukZ.jpg",
-  "mdb_score": "4.2",
+  "mdb_score": "4.4",
   "title": "November 1963 (2026)",
   "synopsis": "Through the eyes of mob boss Sam Giancana's brother, Pepe, an alleged conspiracy unfolds linking the Kennedy family's ties to organized crime with the assassination of President John F. Kennedy.",
   "watch": null,
@@ -8722,17 +8944,17 @@
    "IMDb": {
     "url": "https://www.imdb.com/title/tt9219630",
     "rating": "6.1",
-    "votes": "769"
+    "votes": "781"
    },
    "Trakt": {
     "url": "https://trakt.tv/movies/november-1963-2026",
     "rating": "69",
-    "votes": "69"
+    "votes": "76"
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1287520",
-    "rating": "66",
-    "votes": "15"
+    "rating": "68",
+    "votes": "16"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/november-1963/",
@@ -8746,7 +8968,7 @@
    },
    "Popcorn": {
     "url": "https://www.rottentomatoes.com/m/november_1963",
-    "rating": "66",
+    "rating": "67",
     "votes": "100"
    },
    "Metacritic": {
@@ -8779,8 +9001,8 @@
    },
    "TMDb": {
     "url": "https://www.themoviedb.org/movie/1228834",
-    "rating": "58",
-    "votes": "123"
+    "rating": "57",
+    "votes": "124"
    },
    "Letterboxd": {
     "url": "https://letterboxd.com/film/the-fix-2026/",
